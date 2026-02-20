@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<!-- saved from url=(0031)http://localhost:9000/home.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+    <link rel="stylesheet" type="text/css" href="./home_pm_files/styles.css">
+    <link href="./home_pm_files/css2" rel="stylesheet">
+<style type="text/css">:root {
+   --df-messenger-bot-message: #ecf3fe;
+   --df-messenger-button-titlebar-color: #0b57d0;
+   --df-messenger-button-titlebar-font-color: white;
+   --df-messenger-chat-background-color: #fafafa;
+   --df-messenger-font-color: #001d35;
+   --df-messenger-input-box-color: white;
+   --df-messenger-input-font-color: rgba(0,0,0,0.87);
+   --df-messenger-input-placeholder-font-color: #757575;
+   --df-messenger-minimized-chat-close-icon-color: rgba(0,0,0,0.87);
+   --df-messenger-send-icon: #1e88e5;
+   --df-messenger-user-message: #e1e3e1;
+   --df-messenger-chip-color: white;
+   --df-messenger-chip-border-color: #e0e0e0;
+   --df-messenger-focus-color: #1e88e5;
+   --df-messenger-focus-color-contrast: white;
+ }</style><link href="./home_pm_files/icon" rel="stylesheet" type="text/css"><link href="./home_pm_files/css" rel="stylesheet" type="text/css"></head>
+<body>
+	<div class="container">
+    <header>
+        <nav>
+            <a href="http://localhost:9000/home.html#home">HOME</a> |
+            <a href="http://localhost:9000/home.html#menu">MENU</a> |
+            <a href="http://localhost:9000/home.html#location">LOCATION</a> |
+            <a href="http://localhost:9000/home.html#aboutus">ABOUT US</a> |
+            <a href="http://localhost:9000/home.html#contactus">CONTACT US</a>
+        </nav>
+    </header>
+
+    <section id="home">
+		<img src="./home_pm_files/banner.jpg">
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="grid-container">
+            <img src="./home_pm_files/menu1.jpg" alt="Menu item 1">
+            <img src="./home_pm_files/menu2.jpg" alt="Menu item 2">
+            <img src="./home_pm_files/menu3.jpg" alt="Menu item 3">
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>Location</h2>
+        <p>38 Patli Gali, Mumbai</p>
+    </section>
+
+    <section id="contactus">
+        <h2>Contact Us</h2>
+        <p>Got questions? Want to place an order? Call us at +91791234567 or email us at info@atliqfastfood.com</p>
+    </section>
+
+	</div>
+
+    <!--  Dialogflow Messenger -->
+    <script src="./home_pm_files/bootstrap.js.download"></script>
+
+    <df-messenger intent="WELCOME" chat-title="Poornima_food" agent-id="f63e09bb-1485-4dac-9193-77221cf79294" language-code="en" session-id="dfMessenger-92548757" api-uri="https://dialogflow.cloud.google.com/v1/integrations/messenger/webhook" expand=""><template shadowrootmode="open"><!---->
+      <!--?lit$447417973$--><style>
+      @import url(//fonts.googleapis.com/icon?family=Material+Icons);
+    </style>
+      <div class="df-messenger-wrapper expanded ">
+        <div id="topFocusTrap" class="small-screen-only" tabindex="0">
+        </div>
+        <df-messenger-chat id="df-chat-wrapper"><template shadowrootmode="open"><!---->
+      <div role="dialog" class="chat-wrapper chat-open" aria-label="Poornima_food">
+        <!--?lit$447417973$-->
+      <df-messenger-titlebar><template shadowrootmode="open"><!---->
+      <div class="title-wrapper">
+        <h2 class="focus-outline-contrast focus-outset" id="dfTitlebar" tabindex="-1"><!--?lit$447417973$-->Poornima_food</h2>
+        <button id="minimizeIconButton" class="focus-outline-contrast focus-inset" aria-label="Minimize">
+          <svg height="24" viewBox="0 0 24 24" id="minimizeIcon" width="24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0h24v24H0z" fill="none"></path>
+            <path d="M9 5v2h6.59L4 18.59 5.41 20 17 8.41V15h2V5z"></path>
+          </svg>
+        </button>
+      </div>
+    </template>
+      </df-messenger-titlebar>
+      <df-message-list><template shadowrootmode="open"><!---->
+        <div class="message-list-wrapper"> <!--?lit$447417973$--> <div aria-live="polite" class="error ">
+      <!--?lit$447417973$-->Something went wrong, please try again.
+    </div> <!--?lit$447417973$--> <div id="messageList" aria-live="polite" class="df-message-list">
+      <!--?lit$447417973$--><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Good day! What can I do for you today? You can say "New Order" or "Track Order"
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->hi
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Hello, how can I help you? You can say "New Order" or "Track Order"
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->new order
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Starting new order. Specify food items and quantities. For example, you can say, "I would like to order two pizzas and one mango lassi. Also, we have only the following items on our menu: Pav Bhaji, Chole Bhature, Pizza, Mango Lassi, Masala Dosa, Biryani, Vada Pav, Rava Dosa, and Samosa.
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->i want three pizza
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->please tell the number of items you want
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->3
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->So far you have: 3 pizza. Anything else?
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->one samosa
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->please clarify the number of items you want
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->4
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->So far you have: 3 pizza, 4 samosa. Anything else?
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->remove 2 samosa
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Removed samosa. Remaining order: 3 pizza
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->add one rava dosa
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->please tell the count of the given items
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->4
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->So far you have: 3 pizza, 4 rava dosa. Anything else?
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->no
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Awesome. Your order has been placed! Order id: 46. Total: 52.00. Pay on delivery.
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->sure
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->I'm having trouble finding your order. Please place a new order.
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->track my order
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Whats your tracking id?
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->44
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->Order 44 status: in progress
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message><!----><div class="message user-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->I Say:</span>
+      <!--?lit$447417973$-->thsnk you
+    </div></df-message> </span><!----><!----><span class="animation"> <!--?lit$447417973$--><df-message isbot=""><!----><div class="message bot-message">
+      <span class="visually-hidden"><!--?lit$447417973$-->Agent Says:</span>
+      <!--?lit$447417973$-->I didn't understand. You can say 'New Order' or 'Track Order'. Also, in a new order, please mention only items from our available menu: Pav Bhaji, Chole Bhature, Pizza, Mango Lassi, Masala Dosa, Biryani, Vada Pav, Rava Dosa, and Samosa. Also specify a quantity for each item for example: "One pizza and 2 chole bhature"
+    </div></df-message> </span><!---->
+      <!--?lit$447417973$-->
+    </div> </div>
+      </template>
+      </df-message-list>
+      <df-messenger-user-input><template shadowrootmode="open"><!---->
+      <div class="input-container">
+        <!--?lit$447417973$-->
+        <div class="input-box-wrapper invalid ">
+          <input type="text" placeholder="Ask something..." aria-label="Talk to Agent">
+          <button class="focus-outline focus-inset" id="sendIconButton" aria-label="Send">
+            <svg xmlns="http://www.w3.org/2000/svg" id="sendIcon">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+              <path d="M0 0h24v24H0z" fill="none"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </template>
+      </df-messenger-user-input>
+    
+      </div>
+    </template>
+        </df-messenger-chat>
+        <button class="focus-outline-round focus-outset focus-circle" id="widgetIcon" aria-controls="df-chat-wrapper" aria-expanded="true" aria-label="Close Chat">
+          <!--?lit$447417973$-->
+      <div id="closeIcon" class="rotate-fade">
+        <!--?lit$447417973$-->
+  <svg id="closeSvg" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59
+      12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path>
+    <path d="M0 0h24v24H0z" fill="none"></path>
+  </svg>
+
+      </div>
+     <!--?lit$447417973$--> <div class="df-chat-icon default">
+      <!--?lit$447417973$-->
+  <svg id="defaultSvg" height="36px" width="36px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="11999 18083
+    41 52">
+    <defs>
+      <style>
+        .cls-1 {
+          clip-path: url(#clip-path);
+        }
+
+        .cls-2 {
+          fill: #ef6c00;
+        }
+
+        .cls-3 {
+          fill: #ff9800;
+        }
+
+        .cls-4 {
+          fill: #bf360c;
+        }
+
+        .cls-4,
+        .cls-5 {
+          opacity: 0.1;
+        }
+
+        .cls-5 {
+          fill: #fff;
+        }
+      </style>
+      <clippath id="clip-path">
+        <path id="Path_1082" data-name="Path 1082" d="M39.217,10.27,22.275.48a3.559,3.559,0,0,0-3.554,0L1.779,
+          10.27A3.572,3.572,0,0,0,.01,13.357v19.6a3.569,3.569,0,0,0,
+          1.769,3.079l8.479,4.907v10a1.064,1.064,0,0,0,1.071,1.064,
+          1.013,1.013,0,0,0,.527-.146L39.241,36.041a3.532,3.532,0,0,0,
+          1.769-3.079v-19.6A3.575,3.575,0,0,0,39.217,10.27Z" transform="translate(0 0)"></path>
+      </clippath>
+    </defs>
+    <g id="Group_1192" data-name="Group 1192" class="cls-1" transform="translate(11998.99 18082.994)">
+      <path id="Path_1078" data-name="Path 1078" class="cls-2" d="M0,13.91V37.6l10.248,5.923V55.377L40.984,
+        37.6V13.91L20.5,25.755Z" transform="translate(0.002 -2.608)"></path>
+      <path id="Path_1079" data-name="Path 1079" class="cls-3" d="M0,11.175,20.5-.67,40.984,11.175,20.5,23.021Z" transform="translate(0.002 0.127)"></path>
+      <path id="Path_1080" data-name="Path 1080" class="cls-4" d="M40.5,13.56,20.139,25.332.13,13.763,
+        0,13.844,20.5,25.69,40.984,13.844Z" transform="translate(0.002 -2.542)"></path>
+      <path id="Path_1081" data-name="Path 1081" class="cls-5" d="M20.5,25.772.13,14,0,14.073,20.5,25.918Z" transform="translate(0.002 -2.625)"></path>
+    </g>
+  </svg>
+
+    </div>
+        </button>
+        <div id="bottomFocusTrap" class="small-screen-only" tabindex="0"></div>
+      </div>
+    </template>
+    </df-messenger>
+
+
+<script src="./home_pm_files/messenger-internal.min.js.download"></script></body></html>
