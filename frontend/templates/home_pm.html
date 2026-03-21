@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poornima Food</title>
+    <link rel="stylesheet" type="text/css" href="../static/css/styles.css">
+    
+    <style type="text/css">
+        :root {
+           --df-messenger-bot-message: #ecf3fe;
+           --df-messenger-button-titlebar-color: #0b57d0;
+           --df-messenger-button-titlebar-font-color: white;
+           --df-messenger-chat-background-color: #fafafa;
+           --df-messenger-font-color: #001d35;
+           --df-messenger-input-box-color: white;
+           --df-messenger-input-font-color: rgba(0,0,0,0.87);
+           --df-messenger-input-placeholder-font-color: #757575;
+           --df-messenger-minimized-chat-close-icon-color: rgba(0,0,0,0.87);
+           --df-messenger-send-icon: #1e88e5;
+           --df-messenger-user-message: #e1e3e1;
+           --df-messenger-chip-color: white;
+           --df-messenger-chip-border-color: #e0e0e0;
+           --df-messenger-focus-color: #1e88e5;
+           --df-messenger-focus-color-contrast: white;
+        }
+    </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+        <nav>
+            <a href="#home">HOME</a> |
+            <a href="#menu">MENU</a> |
+            <a href="#location">LOCATION</a> |
+            <a href="#aboutus">ABOUT US</a> |
+            <a href="#contactus">CONTACT US</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <img src="./static/images/banner.jpg" alt="Banner">
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="grid-container">
+            <img src="./static/images/menu1.jpg" alt="Menu item 1">
+            <img src="./static/images/menu2.jpg" alt="Menu item 2">
+            <img src="./static/images/menu3.jpg" alt="Menu item 3">
+        </div>
+    </section>
+
+    <section id="location">
+        <h2>Location</h2>
+        <p>38 Patli Gali, Mumbai</p>
+    </section>
+
+    <section id="contactus">
+        <h2>Contact Us</h2>
+        <p>Got questions? Want to place an order? Call us at +91791234567 or email us at info@atliqfastfood.com</p>
+    </section>
+  </div>
+
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+      intent="WELCOME"
+      chat-title="Poornima_food"
+      agent-id="f63e09bb-1485-4dac-9193-77221cf79294"
+      language-code="en"
+    ></df-messenger>
+
+</body>
+</html>
