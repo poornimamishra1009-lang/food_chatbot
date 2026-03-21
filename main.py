@@ -1,4 +1,4 @@
-# Author: Dhaval Patel. Codebasics YouTube Channel (Modified + Fixed)
+
 
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
